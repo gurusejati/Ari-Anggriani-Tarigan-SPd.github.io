@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--style CSS-->
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- jQuery (dibutuhkan Turn.js) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Turn.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/turn.js/4.1.0/turn.min.js"></script>
+
+    <!-- PDF.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/responsive.css" />
+    <!--Bootstrap-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Playfair+Display:wght@600&display=swap"
+        rel="stylesheet">
+
+    <title>Portofolio | Ari Anggriani Tarigan</title>
+    <link href="img/logo_ari.png" rel="icon">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="main-container">
+            <div class="nav">
+                <div class="logo">
+                    <a href="/" class="logo-link">
+                        <img src="img/logo-navbar.png" alt="Logo Kampus" class="logo-img">
+                        <span class="logo-text">ARI ANGGRIANI TARIGAN</span>
+                    </a>
+                </div>
+                <!-- Navbar -->
+                <nav>
+                    <ul class="nav-list">
+                        <li><a href="home.html">HOME</a></li>
+                        <li><a href="profil.html">PROFIL</a></li>
+
+                        <!-- DROPDOWN -->
+                        <li class="dropdown">
+                            <a href="artefak.html" class="active">ARTEFAK ▾</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="modul.html" class="active">Modul Ajar</a></li>
+                                <li><a href="media.html">Media</a></li>
+                            </ul>
+                        </li>
+
+                        <li><a href="lampiran.html">LAMPIRAN</a></li>
+                        <li><a href="misi.html">MODEL GURU</a></li>
+                        <li><a href="video.html">DOKUMENTASI</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <!-- End Header -->
+
+    <!--SECTION HERO-->
+    <section id="hero">
+        <video class="hero-video mt-5" autoplay muted loop playsinline>
+            <source src="img/hero-modul.mp4" type="video/mp4">
+            Browser kamu tidak mendukung video.
+        </video>
+    </section>
+    <!--End section hero-->
+
+    <section id="modul" class="py-5 bg-light">
+        <div class="container">
+
+            <!-- Judul -->
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Modul Ajar</h2>
+                <p class="text-muted">Kumpulan modul pembelajaran PPG Prajabatan</p>
+            </div>
+
+            <!-- Carousel -->
+            <div id="modulCarousel" class="carousel slide" data-bs-ride="carousel">
+
+                <div class="carousel-inner">
+
+                    <!-- MODUL 1 -->
+                    <div class="carousel-item active">
+                        <div class="row align-items-center">
+
+                            <!-- PDF VIEW -->
+                            <div class="col-md-7">
+                                <iframe src="file/modul1.pdf" class="w-100 rounded-4 shadow" height="400"></iframe>
+                            </div>
+
+                            <!-- DESKRIPSI -->
+                            <div class="col-md-5">
+                                <h4 class="fw-bold">Modul 1: Pembelajaran Tematik</h4>
+                                <p class="text-muted">
+                                    Modul ini membahas konsep pembelajaran tematik terpadu di sekolah dasar
+                                    yang berfokus pada keterpaduan antar mata pelajaran.
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- MODUL 2 -->
+                    <div class="carousel-item">
+                        <div class="row align-items-center">
+
+                            <div class="col-md-7">
+                                <iframe src="file/modul1.pdf" class="w-100 rounded-4 shadow" height="400"></iframe>
+                            </div>
+
+                            <div class="col-md-5">
+                                <h4 class="fw-bold">Modul 2: Media Pembelajaran</h4>
+                                <p class="text-muted">
+                                    Modul ini berisi berbagai media pembelajaran interaktif untuk meningkatkan
+                                    minat belajar siswa.
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- MODUL 3 -->
+                    <div class="carousel-item">
+                        <div class="row align-items-center">
+
+                            <div class="col-md-7">
+                                <iframe src="file/modul1.pdf" class="w-100 rounded-4 shadow" height="400"></iframe>
+                            </div>
+
+                            <div class="col-md-5">
+                                <h4 class="fw-bold">Modul 3: Evaluasi Pembelajaran</h4>
+                                <p class="text-muted">
+                                    Modul ini menjelaskan teknik evaluasi pembelajaran untuk mengukur
+                                    pencapaian siswa secara efektif.
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- CONTROL -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#modulCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#modulCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+
+            <!-- Social Icons -->
+            <div class="footer-icons mb-3">
+                <a href="#"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-linkedin"></i></a>
+            </div>
+
+            <!-- Copyright -->
+            <p class="mb-0 small text-muted">
+                © 2026 • Made with ❤️ by Ari Anggriani Tarigan
+            </p>
+
+        </div>
+    </footer>
+
+    <!-- End Footer -->
+
+
+    <button id="back-to-top" class="back-to-top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="js/script2.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: false,
+            mirror: true
+        });
+    </script>
+
+</body>
+
+</html>
